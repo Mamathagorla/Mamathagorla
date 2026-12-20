@@ -1,11 +1,36 @@
-# 👋 Hi, I’m Mamatha!
+# Hi, I'm Mamatha Gorla 👋
 
-👀 I’m interested in **AI & Machine Learning, Web Development, and Problem-Solving**  
-🌱 I’m currently learning **Python, Data Structures & Algorithms, and ML Basics**  
-💞️ I’m looking to collaborate on **AI-based tools, Building ML models, Browser Extensions, and Student Productivity Apps**  
-📫 How to reach me: **[mamathagorla12@gmail.com] | [www.linkedin.com/in/mamatha-gorla]**  
-😄 Pronouns: **She/Her**  
-⚡ Fun fact: **I enjoy turning random ideas into real projects — even if I don’t know all the tech yet 😆**
+### AI/ML Developer | Python Developer | Computer Science Undergraduate
+
+I'm a Computer Science undergraduate specializing in Artificial Intelligence and Machine Learning, interested in building practical software solutions and AI-powered applications.
+
+I enjoy working across machine learning, Python development, and full-stack application development, turning ideas into functional projects.
+
+### 🛠️ Technical Skills
+
+- **Programming:** Python, Java, JavaScript, SQL
+- **AI & Machine Learning:** Scikit-learn, Pandas, NumPy, Matplotlib
+- **Web Development:** React, HTML, CSS, FastAPI, REST APIs
+- **Database:** MySQL
+- **Tools:** Git, GitHub, VS Code, Jupyter Notebook, Google Colab
+
+### 🚀 Featured Projects
+
+- **VerifiLens** – AI-powered browser companion for reviewing claims in short-form videos.
+- **Book Recommendation System** – Book recommendations using machine learning techniques.
+- **Listix** – Full-stack task management application.
+
+### 🎯 Current Focus
+
+- Strengthening Data Structures and Algorithms.
+- Developing practical AI/ML applications.
+- Improving software development and problem-solving skills.
+
+### 🤝 Connect With Me
+
+- [LinkedIn](https://www.linkedin.com/in/mamatha-gorla/)
+- [GitHub](https://github.com/Mamathagorla)
+- Email: mamathagorla12@gmail.com
 
 
 <!---
