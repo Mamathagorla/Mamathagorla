@@ -4,22 +4,33 @@
 
 I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning. I enjoy building practical applications and exploring how AI can solve real-world problems.
 
-### 💻 Technical Skills
-- **Languages:** Python, Java, JavaScript, SQL
-- **AI/ML:** Machine Learning, Scikit-learn, Pandas, NumPy
-- **Web Development:** React, HTML, CSS, FastAPI
-- **Tools:** Git, GitHub, VS Code, Jupyter Notebook, MySQL
+## 🌐 Connect With Me
 
-### 🏆 Achievements
-- Economic Times AI Hackathon – Semi-finalist team
-- Smart India Hackathon participant
-- Microsoft Imagine Cup participant
-- HackerRank: Gold in Java, Silver in Python, Bronze in SQL
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Mamathagorla)
+[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mamathagorla12@gmail.com)
+<!-- Add your LinkedIn profile badge here once your profile is ready -->
 
-### 📫 Connect With Me
-- **Email:** mamathagorla12@gmail.com
-- **GitHub:** [Mamathagorla](https://github.com/Mamathagorla)
+## 💻 Tech Stack
 
----
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Scikit-learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
+![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Mamathagorla&show_icons=true&theme=dark&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mamathagorla&layout=compact&theme=dark&hide_border=true)
+
+## 🐍 Contribution Activity
+
+![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
 
 ⭐ *Always learning, building, and exploring new technologies!*
