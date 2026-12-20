@@ -1,8 +1,17 @@
-# Hi, I'm Mamatha Gorla! 👋
+## 👩‍💻 About Me
 
-### AI/ML Enthusiast | Python Developer | Software Developer
+Hi! I'm **Mamatha Gorla**, a Computer Science Engineering student specializing in **Artificial Intelligence and Machine Learning**.
 
-I'm a Computer Science student specializing in Artificial Intelligence and Machine Learning. I enjoy building practical applications and exploring how AI can solve real-world problems.
+I'm passionate about building AI-powered applications and solving real-world problems through technology.
+
+- 🎓 Pursuing B.Tech in CSE (AI & ML).
+- 💻 Skilled in Python, Java, SQL, React, and Machine Learning.
+- 🤖 Interested in Artificial Intelligence, Machine Learning, and Generative AI.
+- 🚀 Experienced in developing projects involving AI/ML and full-stack development.
+- 💡 Participated in hackathons and collaborative technical projects.
+- 🌱 Continuously learning and improving my problem-solving and development skills.
+
+**My Goal:** To grow as an AI/ML Engineer and build meaningful technology that makes a difference.
 
 ## 🌐 Connect With Me
 
@@ -44,8 +53,5 @@ I'm a Computer Science student specializing in Artificial Intelligence and Machi
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Mamathagorla&layout=compact&theme=dark&hide_border=true)
 
-## 🐍 Contribution Activity
-
-![Contribution Snake](https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg)
 
 ⭐ *Always learning, building, and exploring new technologies!*
